@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  margin: 0;
+  background: #f8fafc;
+  color: #0f172a;
+}
+.app header h1 { margin: 0; font-size: 1.5rem; }
+.prompt-form textarea { width: 100%; font-size: 0.95rem; margin-top: 0.5rem; }
+.prompt-form button { margin-top: 0.75rem; }
+.result { margin-top: 1rem; background: #fff; padding: 1rem; border-radius: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
